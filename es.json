@@ -2,8 +2,27 @@
     "Main-Menu": {
         "<color=red>You are playing on a game save from an old version</color>\n\nWe recommend erasing your save to ensure that you are experiencing the new progression as it is meant to be experienced. Additionally, some save information may not transfer correctly.\n\nDon't worry, we'll make a backup of your old data!": "<color=red>Estás jugando con una partida guardada de una versión anterior</color>\n\nTe recomendamos que borres tu partida guardada para asegurarte de que disfrutas de la nueva progresión tal y como está pensada. Además, es posible que parte de la información guardada no se transfiera correctamente.\n\n¡No te preocupes, haremos una copia de seguridad de tus datos antiguos!",
         "?": {
+            "Licensing ({0}/{1})": "Licencia ({0}/{1})",
             "Publishing ({0}/{1})": "Publicaciones ({0}/{1})",
+            "Support ({0}/{1})": "Soporte ({0}/{1})",
             "White Knuckle ({0}/{1})": "White Knuckle ({0}/{1})",
+            "sampleR:2PublishingC4": {
+                "request0:Community": "Comunidad",
+                "request1:Discord moderators": "Moderadores de Discord"
+            },
+            "sampleR:2PublishingC5": {
+                "request0:Authorizers": "Autorizadores",
+                "request1:Discord Leaderboards": "Tablas de clasificación de Discord"
+            },
+            "sampleR:3PublishingC2": {
+                "request0:QA": "QA",
+                "request1:Marketing Manager": "Marketing Manager",
+                "request2:Events and Sales Coordinator": "Coordinador de evento y ventas"
+            },
+            "sampleR:3PublishingC3": {
+                "request0:Additional Community Management": "Administrador Community Management",
+                "request1:Volunteer Moderators": "Moderadores Voluntarios"
+            },
             "sampleR:4White KnuckleС2": {
                 "request0:Concept Art": "Arte conceptual",
                 "request1:UI": "Interfaz",
@@ -23,11 +42,26 @@
                 "request3:Game Design": "Diseño de videojuego",
                 "request4:Art and Animation": "Arte y animación"
             },
+            "sampleR:6SupportC4": {
+                "request0:Special Thanks": "Agradecimientos Especiales",
+                "request1:Friends & Family": "Amigos y Familiares",
+                "request2:For putting up with us": "Por soportarnos",
+                "request3:From all of us at Dark Machine": "De parte de todos nosotros en Dark Machine",
+                "request4:Thank you for being such amazing members of the community.": "Gracias por ser los miembros increíbles de la comunidad.",
+                "request5:And for all the support and feedback you've provided.": "Y por todo el apoyo y comentarios que nos habéis brindado."
+            },
             "sampleR:7PublishingC1": {
                 "request0:DreadXP": "DreadXP",
                 "request1:Executive Producer": "Productor ejecutivo",
                 "request2:Director": "Director",
-                "request3:Head of Production and Operations": "Jefe de Producción y Operaciones"
+                "request3:Head of Production and Operations": "Jefe de Producción y Operaciones",
+                "request4:Producer - Project Manager": "Producción - Gerente de producción",
+                "request5:Producer - Release Manager": "Producción - Release Manager",
+                "request6:Producer - QA Manager": "Producción - QA Manager"
+            },
+            "sampleR:Licensing": {
+                "request0:Fonts": "Fuentes",
+                "request1:A font by Daniel Linssen (Thank you": "Una fuentes de Daniel Linsses (Gracias"
             }
         },
         "COSMETICS": "COSMÉTICOS",
@@ -46,12 +80,123 @@
         },
         "Open Changelog": "Abrir registro de cambios",
         "PLAY": "JUGAR",
-        "QUIT": "DEJAR",
+        "QUIT": "SALIR",
         "SETTINGS": "CONFIGURACIONES",
         "SampleR:2Version": {
             "request0:[white knuckle-": "[white knuckle-",
             "request1:[early-access]": "[acceso-anticipado]"
         },
         "Update Info": "Actualizar información"
+    },
+    "Play": {
+        "Biomod Oversupply": "Exceso de suministros Biomod",
+        "Buddy Trinket": "Amuletos de compañero",
+        "CHALLENGE": {
+            "<b>Communications are down</b>\n<color=#c0c0c0ff>The Comms Array pier has locked up, and each dish requires a firmware update.</color>\n- Grab the <color=yellow>four disks</color>, and deliver them to each <color=yellow>Dish.</color>\n- Then, <color=yellow>return to the server room.": "<b>Las comunicaciones está interrumpidas</b>\n<color=#c0c0c0ff>El muelle de la antena de comunicaciones está bloqueado y cada antena necesita una actualización de firmware.</color>\n- Recoge los<color=yellow>cuatro discos</color>, y llévalos a cada <color=yellow>Antena.</color>\n- Después, <color=yellow>regresa a la sala de servidores.",
+            "<b>Deep In the Old Training Chambers</b>\n<color=#c0c0c0ff>The Event left this sector damaged, but the Local Authority still thinks there's use in it yet.</color>\n- <color=yellow>Race to the end</color> as fast as possible.": "<b>En las profundidades de las antiguas cámaras de entrenamiento</b>\n<color=#c0c0c0ff>El evento dejó este sector dañado, pero las autoridades locales todavía creen que puede ser útil</color>\n- <color=yellow>Corre hasta la meta </color> lo más rápido posible.",
+            "<b>Experimental Artifact: The Shutter</b>\n<color=#c0c0c0ff>Analysis and testing of a Δ-{0} projection has completed.</color>\n- <color=yellow>Use Items</color> to venture into the Extrapolated Dimension.\n- <color=yellow>Retrieve the Disk.</color>\n- Escape the Extrapolated Dimension, <color=red>DO NOT GET ERASED.": "<b>Artefacto experimental: El obturador</b>\n<color=#c0c0c0ff>El analisis y las pruebas de proyección Δ-{0} han finalizado.</color>\n- <color=yellow>Usa objetos</color> para adentrarte en la dimensión Extrapolada.\n- <color=yellow>Recupera el disco.</color>\n- Escapa de la dimensión Extrapolada, <color=red>NO DEJES QUE TE BORREN.",
+            "<b>Resource Harvesting</b>\n<color=#c0c0c0ff>Modified Lambda roaches are loose in the Drainage Sector.</color>\n- <color=yellow>Bank valuable roaches.</color>\n- <color=red>Avoid the Mass</color>, send it back down with every roach banked.\n- Bank roaches in the <color=yellow>Mass Damper</color> to lower the Mass even more.": "<b>Recolección de recursos</b>\n<color=#c0c0c0ff>Hay cucarachas Lambda modificadas sueltas por el Sector de Drenaje</color>\n- <color=yellow>Guarda las cucarachas valiosas en el banco</color>\n- <color=red>Evita la masa</color>y haz que vuelva a descender con cada cucaracha que deposites en el banco\n- Deposita las cucarachas<color=yellow> en el amortiguador de la masa</color> para reducir aún más su tamaño.",
+            "<b>Welcome to the Advanced Course, Climber.</b>\n<color=#c0c0c0ff>Think you're ready to explore the Substructure and beyond?</color>\n- <color=yellow>Race to the end</color> as fast as possible.": "<b>Bienvenido al curos avanzado, escalador!</b>\n<color=#c0c0c0ff>¿Crees que estás preparado para explorar la Subestructura y todo lo que hay más allá?</color>\n- <color=yellow>Corre hasta el final</color> as fast as possible.",
+            "<b>Welcome to the Boost Course, Climber.</b>\n<color=#c0c0c0ff>Every reaction has an equal and opposite reaction.</color>\n- <color=yellow>Race to the top of the tower</color> as fast as possible.": "<b>Bienvenido al curso de impulso, escalador!</b>\n<color=#c0c0c0ff>Toda acción proboca una reacción igual y opuesta.</color>\n- <color=yellow>Llega a lo alto de la torre</color> lo más rápido posible.",
+            "Advanced Course": "Curso avanzado",
+            "Advanced<br>Course": "Curso<br>avanzado",
+            "Beat the Tutorial": "Completa el tutorial",
+            "Boost Course": "Curso de impulso",
+            "Boost<br>Course": "Curso<br>de impulso",
+            "CHALLENGE": "DESAFIO",
+            "Comms Array": "Matriz de comunicaciones",
+            "Comms<br>Array": "Antena de<br>Comunicaciones",
+            "Fractured Territory": "Territorio fracturado",
+            "Loop in Endless Substructure": "Da una vuelta en la subestructura infinita",
+            "Roach Run": "Carrera de cucarachas",
+            "Roach<br>Run": "Carrera<br>de cucarachas",
+            "Shuttered Rift": "Grieta sellada",
+            "Shuttered<br>Rift": "Grieta<br>sellada"
+        },
+        "CLOSE": "CERRAR",
+        "DP-{0} Hatch Access": "Acceso a la escotilla DP-0",
+        "ENDLESS": {
+            "BEAT THE CAMPAIGN": "COMPLETA LA CAMPAÑA",
+            "Beat the Campaign": "Completa la campaña",
+            "COMING SOON": "PRÓXIMAMENTE",
+            "ENDLESS": "INFINITO",
+            "Endless Abyss": "Abismo infinito",
+            "Endless Habitation": "Hábitat infinito",
+            "Endless Nest": "Nido infinito",
+            "Endless Pipeworks": "Alcantarillados infinitos",
+            "Endless Silos": "Silos infinitos",
+            "Endless Substructure": "Subestructura infinita",
+            "Endless Superstructure": "Superestructura infinita",
+            "Endless Underworks": "Obras subterráneas sin fin",
+            "REACH PIPEWORKS": "ALCANZA EL ALCANTARILLADO",
+            "Reach Habitation": "Alcanza el hábitat",
+            "Reach Pipeworks": "Alcanza el alcantarillado",
+            "Reach The Nest": "Alcanza El nido",
+            "Reach the Abyss": "Alcanza el abismo"
+        },
+        "Event": {
+            "AUTUMN": "OTOÑO",
+            "Event": "Evento",
+            "Parasite": "Parásito",
+            "WINTER": "INVIERNO"
+        },
+        "Facility": "Instalación",
+        "Facility Credits.": "Créditos de las instalaciones.",
+        "Global Upgrades": {
+            "sampleG:Global Upgrades": {
+                "Biomod Oversupply": "Exceso de suministros de Biomod",
+                "Buddy Trinket": "Amuletos de compañero",
+                "CANNOT AFFORD": "FONDOS INSUFICIENTES",
+                "Deactivates maintenance hatch locks in": "Desactiva las cerraduras de las escotillas en",
+                "Deactivates maintenance hatch locks in Interlude: Ascent.": "Desactiva las cerraduras de las escotillas de mantenimiento en Interludio: Ascenso.",
+                "Facility Credits.": "Créditos de instalación.",
+                "LOCKED": "BLOQUEADO",
+                "NOT ENOUGH CREDITS": "CRÉDITOS INSUFICIENTES",
+                "New Maintenance Worker Gloves (Cosmetic)": "Guantes nuevos de mantenimiento (Cosmético)",
+                "Ornamental Hammer (Auction)": "Martillo ornamental (Subasta)",
+                "Pouch Trinket": "Amuleto de bolsillo",
+                "Release DP-{0} Maintenance Security Locks": "Suelta las cerraduras de seguridad de mantenimiento DP-{0}",
+                "Requires": "Requiere",
+                "Slows time when your inventory is open.": "Ralentiza el tiempo cuando tienes el inventario abierto.",
+                "Starter Loan": "Préstamo inicial",
+                "Used Maintenance Worker Gloves (Cosmetic)": "Guantes usados de mantenimiento (Cosmético)",
+                "Work Gloves (New)": "Guantes de trabajo (Nuevos)",
+                "Work Gloves (Used)": "Guantes de trabajo (Usados)",
+                "header:A set of specialty work gloves.": "Un par de guantes de trabajo especializados.",
+                "header:Available For All Maintenance Workers!": "¡Disponible para todo el personal de mantenimiento!",
+                "header:Calming Buddy Trinket: Feeling stressed?": "Amuleto relajante de compañero: ¿Te sientes estresado?",
+                "header:For sale: Discovered in the deep facility after the First Event, now available for auction!": "En venta: Descubierta en las instalaciones subterráneas despiece del Primer Evento. ¡Ahora disponible para subasta!",
+                "header:INSTALL COMPLETE": "INSTALACIÓN COMPLETADA",
+                "header:Increases your starting roach bank withdrawal to {0} roaches.": "Aumenta la cantidad inicial de cucarachas que puedes retirar del banco a {0}.",
+                "header:Installing..": "Instalando..",
+                "header:LAST BID TIMED OUT. ERROR REACHING AUCTION DIRECTOR SERVICES.": "LA ÚLTIMA PUJA A EXPIRADO. ERROR AL CONECTAR CON LOS SERVICIOS DEL DIRECTOR DE SUBASTAS.",
+                "header:Maintenance Security Locks": "Cerraduras de seguridad de mantenimiento",
+                "header:Once per station, allows you to reroll perks, at a cost.": "Una vea por estación, te permite volver a elegir las ventajas a cambio de un coste.",
+                "header:Pouches can stack up to five items for the capacity of one.": "Una bolsa pequeña con una capacidad de hasta 5 objetos.",
+                "header:Starting Withdrawal Limit Increase": "Aumento del límite de retirada inicial",
+                "header:THANK YOU FOR YOUR HARD WORK": "GRACIAS POR TU ESFUERZO Y DEDICACIÓN"
+            }
+        },
+        "MAIN": {
+            "<color=#c0c0c0ff>Learn the basics of how to play White Knuckle.</color>\n- <color=yellow>Basic Climbing</color>\n- <color=yellow>Momentum and Stamina</color>\n- <color=yellow>Core Item Usage</color>": "<color=#c0c0c0ff>Aprende los conceptos básicos para jugar a White Knuckle</color>\n- <color=yellow>Escalada básica</color>\n- <color=yellow>Impulso y resistencia</color>\n- <color=yellow>Uso de objetos escenciales</color>",
+            "CAMPAIGN": "CAMPAÑA",
+            "Campaign": "Campaña",
+            "Finish the Tutorial": "Terminar el tutorial",
+            "MAIN": "PRINCIPAL",
+            "Practice your technique in a safe environment.\n<color=yellow>- Race Mode\n<color=yellow>- Customizeable Difficulty\n<color=yellow>- Endless Climbing\n<color=red>Note: Some Achievements are blocked in this mode.</color>": "Practica tus técnicas en un entorno seguro.\n<color=yellow>- Modo carrera\n<color=yellow>- Personalizar dificultad\n<color=yellow>- Escalada sin fin\n<color=red>Note: Algunos logros están bloqueados en este modo.</color>",
+            "TRAINING": "ENTRENAMIENTO",
+            "Training Sector": "Zona de entrenamiento",
+            "Tutorial": "TUTORIAL"
+        },
+        "NOT ENOUGH CREDITS": "CRÉDITOS INSUFICIENTES",
+        "New Maintenance Worker Gloves (Cosmetic)": "Guantes nuevos de mantenimiento (Cosméticos)",
+        "Ornamental Hammer (Auction)": "Martillo ornamental (Subasta)",
+        "Pouch Trinket": "Amuletos de bolsillo",
+        "Requires Starter Loan ({0})": "Requiere Préstamo Inicial ({0})",
+        "Starter Loan ({0})": "Préstamo inicial ({0})",
+        "Used Maintenance Worker Gloves (Cosmetic)": "Guantes de mantenimiento usados (Cométicos)",
+        "Work Gloves (New)": "Guantes de trabajo (Nuevos)",
+        "Work Gloves (Used)": "Guantes de trabajo (Usados)",
+        "You have insufficient funds to purchase this.": "No tienes fondos suficientes para comprar esto."
     }
 }
