@@ -4,11 +4,15 @@
     },
     "Cosmetics": {
         "Hands": {
+            ".rebmilC eht era uoY": ".залохреВ - иТ",
             "Authors": {
                 "Balabanobo": "Balabanobo",
                 "Holly": "Holly",
                 "Quinn": "Quinn"
             },
+            "Bloodied": "У крові",
+            "Celestial": "Зоряні",
+            "Climber": "Верхолаз",
             "Colors": {
                 "Accessory Opacity": "Прозорість аксесуару",
                 "Black ({0}/{1})": "Чорний ({0}/{1})",
@@ -21,7 +25,24 @@
                 "Red ({0}/{1})": "Червоний ({0}\\{1})",
                 "Teal ({0}/{1})": "Бірюзовий ({0}/{1})",
                 "White ({0}/{1})": "Білий ({0}/{1})"
-            }
+            },
+            "Don't Lose these.": "Не втрать.",
+            "Experienced Climber": "Досвідчений верхолаз",
+            "Hands": "Руки",
+            "Hands ({0}/{1})": "Руки ({0}/{1})",
+            "Happy Holidays! These should keep you plenty warm.": "Зі святами! Ця пара повинна зігріти вас вдосталь.",
+            "Holiday Gloves": "Зимові рукавички",
+            "Inverted Climber": "Зворотній верхолаз",
+            "Leather Gloves": "Шкіряні рукавиці",
+            "Leather gloves: Terrible for climbing, but nothing is cooler.": "Шкіряні рукавиці: Жахливі для підйомів, але крутіше - нема.",
+            "Maintenance Gloves": "Робітничі рукавиці",
+            "Maintenance Gloves Worn": "Зношені робітничі рукавиці",
+            "Outline": "Обрис",
+            "Someone Lost These.": "Хтось їх втратив.",
+            "You are hurt, bloodied, but stronger than ever.": "Ви поранені, покриті кров'ю, але сильніше, як ніколи.",
+            "You are the Climber.": "Ви - верхолаз.",
+            "You only see the concrete you are grabbing, the rebar you are throwing. Your form does not matter.": "Ти лише бачиш цемент, за який хапаєшся, арматуру, яку кидаєш. Твоя форма не має значення.",
+            "You've climbed enough to show signs of your experience.": "Ви подолали достатньо, і можете показати свій досвід."
         }
     },
     "Game": {
@@ -177,6 +198,7 @@
         "ZONE SECURED. YOU ARE FREE TO EXIT.": "БЕЗПЕКА. ВИ МОЖЕТЕ ВИЙТИ БЕЗ ВТРАТ."
     },
     "LOGBOOK": {
+        "BACK": "НАЗАД",
         "Global Stats": "Загальні показники",
         "Stats": {
             "Average Speed: {0} Meters": "Середня швидкість: {0} метрів",
@@ -238,6 +260,9 @@
                 "<size=20>COMPETITIVE</size>\n<color=grey>Unlocked</color>": "<size=20>ЗМАГАЛЬНИЙ РЕЖИМ</size>\n<color=grey>Розблоковано</color>",
                 "<size=20>UNLIMITED</size>\n<color=grey>Unlocked</color>": "<size=20>БЕЗ ЛІМІТІВ</size>\n<color=grey>Розблоковано</color>",
                 "<size={0}>HARDMODE</size>\n<color=grey>Unlocked</color>": "<size={0}>СКЛАДНИЙ РЕЖИМ</size>\n<color=grey>Розблоковано</color>",
+                "<size={0}>REDACTED</size>\n<color=grey>BEAT THE CAMPAIGN</color>": "<size=20>РЕДАГОВАНО</size>\n<color=grey>ПРОЙДІТЬ КАМПАНІЮ</color>",
+                "<size={0}>REDACTED</size>\n<color=grey>CLIMB {1} METERS IN ENDLESS</color>": "<size=20>РЕДАГОВАНО</size>\n<color=grey>ПОДОЛАЙТЕ {1} МЕТРІВ В НЕСКІНЧЕННОМУ РЕЖИМІ</color>",
+                "<size={0}>REDACTED</size>\n<color=grey>FULLY UPGRADE ALL CAMPAIGN FACILITIES</color>": "<size=20>РЕДАГОВАНО</size>\n<color=grey>РОЗБЛОКУЙТЕ ВСІ МОДИФІКАЦІЇ КОМПЛЕКСУ В КАМПАНІЇ</color>",
                 "Gamemodes ({0}/{1})": "Режими ({0}/{1})"
             },
             "Items": {
