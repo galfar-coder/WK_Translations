@@ -5,6 +5,8 @@
     "Cosmetics": {
         "Hands": {
             ".rebmilC eht era uoY": ".залохреВ - иТ",
+            "<i>I felt pain there, as the <color=red>sphere</color> radiated. I would change from that rotten form into something new, something pure.</i>": "<i>Я відчував біль, коли <color=red>сфера</color> опромінювала мене. Я б замінив свою гнилу форму чимось новим, чимось невинним.</i>",
+            "<i>It was beautiful, a <color=red>brilliant gleaming thing</color>. How the Authority would pay for their crimes, in such exquisite agony.</i>": "<i>Вона була прекрасна; <color=red>річ, охоплена сяйвом зірок</color>. Це те, як Влада відплатить за свої злочини, в такій вишуканій агонії.</i>",
             "Authors": {
                 "Balabanobo": "Balabanobo",
                 "Holly": "Holly",
@@ -13,6 +15,7 @@
             "Bloodied": "У крові",
             "Celestial": "Зоряні",
             "Climber": "Верхолаз",
+            "Climber Streaked": "Порізаний верхолаз",
             "Colors": {
                 "Accessory Opacity": "Прозорість аксесуару",
                 "Black ({0}/{1})": "Чорний ({0}/{1})",
@@ -26,6 +29,7 @@
                 "Teal ({0}/{1})": "Бірюзовий ({0}/{1})",
                 "White ({0}/{1})": "Білий ({0}/{1})"
             },
+            "Denizen": "Мешканець",
             "Don't Lose these.": "Не втрать.",
             "Experienced Climber": "Досвідчений верхолаз",
             "Hands": "Руки",
@@ -37,11 +41,19 @@
             "Leather gloves: Terrible for climbing, but nothing is cooler.": "Шкіряні рукавиці: Жахливі для підйомів, але крутіше - нема.",
             "Maintenance Gloves": "Робітничі рукавиці",
             "Maintenance Gloves Worn": "Зношені робітничі рукавиці",
+            "Marionette": "Маріонетка",
             "Outline": "Обрис",
+            "Skeletal Tattoo": "Кісткове татуювання",
             "Someone Lost These.": "Хтось їх втратив.",
+            "Sunrise": "Схід сонця",
+            "Tape is commonly used to protect your hands during climbs.": "Обмотування часто застосовують для захисту рук при скелелазанні.",
+            "This particular tattoo is common among the SB{0} extermination teams.": "Це татуювання досить поширене серед команд винищення SB{0}.",
+            "Wraps": "Бинти",
             "You are hurt, bloodied, but stronger than ever.": "Ви поранені, покриті кров'ю, але сильніше, як ніколи.",
+            "You are something else, something from beyond the veil. Maybe you were human once. Maybe.": "Ти - щось інше, щось з поза завіс іншого світу. Можливо, ти колись був людиною. Можливо.",
             "You are the Climber.": "Ви - верхолаз.",
             "You only see the concrete you are grabbing, the rebar you are throwing. Your form does not matter.": "Ти лише бачиш цемент, за який хапаєшся, арматуру, яку кидаєш. Твоя форма не має значення.",
+            "You've been through so much, but the world has changed you.": "Ти пережив стільки всього, але світ змінив тебе.",
             "You've climbed enough to show signs of your experience.": "Ви подолали достатньо, і можете показати свій досвід."
         }
     },
