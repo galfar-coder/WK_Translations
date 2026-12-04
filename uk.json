@@ -1,4 +1,7 @@
 {
+    "Console": {
+        "You are playing in IRON KNUCKLE mode. No perks for you!": "Ви граєте в режимі \"Залізний кулак\". Ніяких покращень!"
+    },
     "Cosmetics": {
         "Hands": {
             "Authors": {
@@ -217,6 +220,26 @@
             "[REDACTED]": "[РЕДАГОВАНО]"
         },
         "Unlocks": {
+            "Challenges": {
+                "<size={0}>ADVANCED COURSE</size>\n<color=grey>Unlocked</color>": "<size={0}>ПРОСУНУТИЙ ШЛЯХ</size>\n<color=grey>Розблоковано</color>",
+                "<size={0}>BOOST COURSE</size>\n<color=grey>Unlocked</color>": "<size={0}>ШЛЯХ ІМПУЛЬСУ</size>\n<color=grey>Розблоковано</color>",
+                "<size={0}>COMMS ARRAY</size>\n<color=grey>Unlocked</color>": "<size={0}>МАСИВ КОМУНІКАЦІЙ</size>\n<color=grey>Розблоковано</color>",
+                "<size={0}>FRACTURED TERRITORY</size>\n<color=grey>Unlocked</color>": "<size={0}>РОЗБИТА ТЕРИТОРІЯ</size>\n<color=grey>Розблоковано</color>",
+                "<size={0}>REDACTED</size>\n<color=grey>FINISH THE TUTORIAL</color>": "<size={0}>РЕДАГОВАНО</size>\n<color=grey>ЗАВЕРШИ НАВЧАННЯ</color>",
+                "<size={0}>REDACTED</size>\n<color=grey>LOOP ENDLESS SUBSTRUCTURE</color>": "<size={0}>РЕДАГОВАНО</size>\n<color=grey>ПРОЙДІТЬ ЦИКЛ В НЕСКІНЧЕННІЙ СУБСТРУКТУРІ</color>",
+                "<size={0}>REDACTED</size>\n<color=grey>REACH HABITATION</color>": "<size={0}>РЕДАГОВАНО</size>\n<color=grey>ДІСТАНЬТЕСЬ ОСІДКУ</color>",
+                "<size={0}>REDACTED</size>\n<color=grey>REACH PIPEWORKS</color>": "<size={0}>РЕДАГОВАНО</size>\n<color=grey>ДІСТАНЬТЕСЬ ДО КОЛЕКТОРА</color>",
+                "<size={0}>REDACTED</size>\n<color=grey>REACH THE ABYSS</color>": "<size={0}>РЕДАГОВАНО</size>\n<color=grey>ДІСТАНЬТЕСЬ ДО БЕЗОДНІ</color>",
+                "<size={0}>ROACH RUN</size>\n<color=grey>Unlocked</color>": "<size={0}>ТАРГАНЯЧИЙ ЗАБІГ</size>\n<color=grey>Розблоковано</color>",
+                "<size={0}>SHUTTERED RIFT</size>\n<color=grey>Unlocked</color>": "<size={0}>РОЗЛОМ В ПЛІВЦІ</size>\n<color=grey>Розблоковано</color>",
+                "Challenges ({0}/{1})": "Виклики ({0}/{1})"
+            },
+            "Gamemodes": {
+                "<size=20>COMPETITIVE</size>\n<color=grey>Unlocked</color>": "<size=20>ЗМАГАЛЬНИЙ РЕЖИМ</size>\n<color=grey>Розблоковано</color>",
+                "<size=20>UNLIMITED</size>\n<color=grey>Unlocked</color>": "<size=20>БЕЗ ЛІМІТІВ</size>\n<color=grey>Розблоковано</color>",
+                "<size={0}>HARDMODE</size>\n<color=grey>Unlocked</color>": "<size={0}>СКЛАДНИЙ РЕЖИМ</size>\n<color=grey>Розблоковано</color>",
+                "Gamemodes ({0}/{1})": "Режими ({0}/{1})"
+            },
             "Items": {
                 "<size={0}>REDACTED</size>\n<color=grey>BE A GOOD MOM</color>": "<size={0}>РЕДАГОВАНО</size>\n<color=grey>БУДЬ ХОРОШОЮ МАМОЮ</color>",
                 "<size={0}>REDACTED</size>\n<color=grey>BE GOOD TO MOM</color>": "<size={0}>РЕДАГОВАНО</size>\n<color=grey>БУДЬ ДОБРИМ ДО МАМИ</color>",
@@ -236,6 +259,14 @@
                 "<size={0}>RESTOCK PILLS</size>\n<color=grey>Unlocked</color>": "<size={0}>ДОСТУП: ПІГУЛКИ</size>\n<color=grey>Розблоковано</color>",
                 "<size={0}>RESTOCK {1}MM AMMO</size>\n<color=grey>Unlocked</color>": "<size={0}>ДОСТУП: {1}ММ НАБОЇ</size>\n<color=grey>Розблоковано</color>",
                 "Items ({0}/{1})": "Предмети ({0}/{1})"
+            },
+            "Perks": {
+                "<size={0}>GRUB PERKS</size>\n<color=grey>Unlocked</color>": "<size={0}>ЛИЧИНКОВІ ПОКРАЩЕННЯ</size>\n<color=grey>Розблоковано</color>",
+                "<size={0}>TIER {1} PERKS</size>\n<color=grey>Unlocked</color>": "<size={0}>ПОКРАЩЕННЯ РІВ. {1}</size>\n<color=grey>Розблоковано</color>",
+                "<size={0}>TIER {1} UNSTABLE PERKS</size>\n<color=grey>Unlocked</color>": "<size={0}>НЕСТАБІЛЬНІ ПОКРАЩЕННЯ РІВ. {1}</size>\n<color=grey>Розблоковано</color>",
+                "<size={0}>UNSTABLE DELTA PERKS</size>\n<color=grey>Unlocked</color>": "<size={0}>НЕСТАБІЛЬНІ ДЕЛЬТА-ПОКРАЩЕННЯ</size>\n<color=grey>Розблоковано</color>",
+                "<size={0}>YOU'RE A GOOD MOM!</size>\n<color=grey>Unlocked</color>": "<size={0}>ТИ ХОРОША МАМА!</size>\n<color=grey>Розблоковано</color>",
+                "Perks ({0}/{1})": "Покращення ({0}/{1})"
             },
             "Regions": {
                 "<size={0}>ABYSS TIER {1}</size>\n<color=grey>Unlocked</color>": "<size={0}>БЕЗОДНЯ РІВ. {1}</size>\n<color=grey>Розблоковано</color>",
@@ -361,6 +392,11 @@
         },
         "Update Info": "Інформація Про Оновлення"
     },
+    "Perk": {
+        "sampleR:Achiv": {
+            "request1:Hardmode & Iron Knuckle": "Складний режим & Залізний кулак"
+        }
+    },
     "Play": {
         "Biomod Oversupply": "Профіцит Біомодів",
         "Buddy Trinket": "Дрібничка: Бадді",
@@ -425,7 +461,7 @@
             "WINTER": "ЗИМА"
         },
         "Facility": "Комплекс",
-        "Facility Credits.": "Кредити Комплексу",
+        "Facility Credits.": "Кредити Комплексу.",
         "Global Upgrades": {
             "sampleG:Global Upgrades": {
                 "Biomod Oversupply": "Профіцит Біомодів",
@@ -454,7 +490,7 @@
                 "header:Increases your starting roach bank withdrawal to {0} roaches.": "Збільшує рахунок на початку гри до {0} тарганів.",
                 "header:Installing..": "Встановлення..",
                 "header:LAST BID TIMED OUT. ERROR REACHING AUCTION DIRECTOR SERVICES.": "ОСТАННЯ ПРОПОЗИЦІЯ ЗАСТАРІЛА. ПОМИЛКА ПРИ ЗВЕРНЕННІ ДО УПРАВЛІННЯ АУКЦІОНУ.",
-                "header:Once per station, allows you to reroll perks, at a cost.": "Дозволяє платно обернути набір вмінь, один раз за станцію.",
+                "header:Once per station, allows you to reroll perks, at a cost.": "Дозволяє платно обернути набір покращень, один раз за станцію.",
                 "header:Pouches can stack up to five items for the capacity of one.": "Підсумки можуть тримати до п'яти предметів за ціною ваги одного.",
                 "header:Starting Withdrawal Limit Increase": "Збільшення Початкового Ліміту Виведення",
                 "header:THANK YOU FOR YOUR HARD WORK": "ДЯКУЮ ЗА ВАШУ НАПОЛЕГЛИВУ ПРАЦЮ",
@@ -514,17 +550,20 @@
         "FULLY UPGRADE ALL CAMPAIGN FACILITIES": "РОЗБЛОКУЙТЕ ВСІ МОДИФІКАЦІЇ КОМПЛЕКСУ В КАМПАНІЇ",
         "Good Luck": "Щасти",
         "Hard Mode": "Складний режим",
-        "Iron Knuckle": "Iron Knuckle",
+        "Iron Knuckle": "Залізний кулак",
         "LOCKER {0}": "СКРИНЯ {0}",
-        "No Saves, Perks, Shortcuts, or Starting Roaches": "Без збережень, здібностей, коротких шляхів або початкових тарганів",
+        "No Saves, Perks, Shortcuts, or Starting Roaches": "Без збережень, покращень, коротких шляхів або початкових тарганів",
         "SCORE MULTIPLIER:": "МНОЖНИК РАХУНКУ:",
         "Standardized Gamemode for Speedrunning": "Стандартизований режим для спідранінга",
         "Start Run": "Розпочати забіг",
         "TRINKETS & BINDINGS": "ТАЛІСМАНИ & ОБТЯЖЕННЯ",
         "Trinkets": "Талісмани",
-        "Trinkets are not available in Iron Knuckle": "Талісмани не доступні в режимі Iron Knuckle",
+        "Trinkets are not available in Iron Knuckle": "Талісмани не доступні в режимі \"Залізний кулак\"",
         "Unlimited": "Без лімітів",
         "Unlimited Roaches": "Безлімітні таргани",
         "{0}X": "{0}X"
+    },
+    "notes": {
+        "To Workers:\n\nThis is Iron Knuckle, NO SHORTCUTS ALLOWED!": "Усім робочим:\n\nЦе \"Залізний кулак\", ЗРІЗАТИ ШЛЯХ ЗАБОРОНЕНО!"
     }
 }
