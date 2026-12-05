@@ -897,7 +897,7 @@
             "sampleR:4White KnuckleС2": {
                 "request0:Concept Art": "Arte Conceitual",
                 "request1:UI": "Interface do Usuário",
-                "request2:In-game Illustration": "Ilustrações do Jogo",
+                "request2:In-game Illustration": "Ilustrações em Jogo",
                 "request3:Marketing & Trailers": "Marketing & Trailers"
             },
             "sampleR:4White KnuckleС3": {
@@ -943,7 +943,7 @@
         "LOGBOOK": "REGISTROS",
         "Loading: {0}%": "Carregando: {0}%",
         "Old": {
-            "BACKUP AND ERASE": "",
+            "BACKUP AND ERASE": "BACKUP E APAGAR",
             "CREDITS": "CRÉDITOS",
             "SKIP\n(NOT RECOMMENDED)": "PULAR\n(NÃO RECOMENDADO)",
             "Score Bonuses": "Bônus de Pontuação",
@@ -1564,7 +1564,7 @@
             "Endless Silos": "Silos Infinitos",
             "Endless Substructure": "Subestrutura Infinita",
             "Endless Superstructure": "Superestrutura Infinita",
-            "Endless Underworks": "",
+            "Endless Underworks": "Obras Inferiores Infinitas",
             "REACH PIPEWORKS": "",
             "Reach Habitation": "Chegue na Habitação",
             "Reach Pipeworks": "",
@@ -1599,7 +1599,7 @@
                 "Requires": "Requer",
                 "Slows time when your inventory is open.": "Desacelera o tempo quando seu inventário está aberto.",
                 "Starter Loan": "Empréstimo Inicial",
-                "Used Maintenance Worker Gloves (Cosmetic)": "Luvas de Operário da Manutenção Novas (Cosmético)",
+                "Used Maintenance Worker Gloves (Cosmetic)": "Luvas de Operário da Manutenção Usadas (Cosmético)",
                 "Work Gloves (New)": "Luvas de Trabalho (novas)",
                 "Work Gloves (Used)": "Luvas de Trabalho (Usadas)",
                 "header:A set of specialty work gloves.": "Um conjunto de luvas de trabalho especializadas.",
