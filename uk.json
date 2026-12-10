@@ -52,6 +52,16 @@
             "Hands ({0}/{1})": "Руки ({0}/{1})",
             "Happy Holidays! These should keep you plenty warm.": "Зі святами! Ця пара повинна зігріти вас вдосталь.",
             "Holiday Gloves": "Зимові рукавички",
+            "How Get": {
+                "Beat Advanced Course": "Пройдіть Просунутий шлях",
+                "Beat Parasite": "Пройдіть \"Паразит\"",
+                "Climb {0} meters in any Endless mode.": "Подолайте {0} метрів в будь-якому нескінченному режимі.",
+                "Find the Playground": "Знайдіть Гральний майданчик",
+                "Global Facility Upgrade": "Загальне покращення для комплексу",
+                "Reach the Bitter Icebox in Chimney": "Дістаньтесь до Кусючого льодовника в Димарі",
+                "Reach the Lost Pier": "Дістаньтесь до Загубленого пірсу",
+                "Sacrifice": "Принесіть жертву"
+            },
             "Inverted Climber": "Зворотній верхолаз",
             "Leather Gloves": "Шкіряні рукавиці",
             "Leather gloves: Terrible for climbing, but nothing is cooler.": "Шкіряні рукавиці: Жахливі для підйомів, але крутіше - нема.",
