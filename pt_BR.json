@@ -1531,16 +1531,16 @@
             "Advanced<br>Course": "",
             "Beat the Tutorial": "Complete o Tutorial",
             "Boost Course": "Percurso de Impulso",
-            "Boost<br>Course": "",
+            "Boost<br>Course": "Percurso<br>de Impulso",
             "CHALLENGE": "DESAFIO",
             "Comms Array": "Matriz de Comunicações",
-            "Comms<br>Array": "",
+            "Comms<br>Array": "Matriz de<br>Comunicações",
             "Fractured Territory": "Território Fraturado",
             "Loop in Endless Substructure": "",
             "Roach Run": "Corrida das Baratas",
-            "Roach<br>Run": "",
+            "Roach<br>Run": "Corrida<br>das Baratas",
             "Shuttered Rift": "Fenda do Obturador",
-            "Shuttered<br>Rift": ""
+            "Shuttered<br>Rift": "Fenda do<br>Obturador"
         },
         "CLOSE": "FECHAR",
         "DEV & QA": {
